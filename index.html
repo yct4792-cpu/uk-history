@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>英国历代全史</title>
+<meta name="theme-color" content="#1d3461">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="英国史">
 <meta name="claude:search" content="一个中英文切换的英国通史网页，从史前、罗马不列颠到2026年，分时期、君主、首相、大事、故事、人物关系图、古今地图、法律、名人和同期中国与世界等标签页。点开任何条目都有弹窗详情，可在页内阅读维基百科、看图片和YouTube视频。明亮的海军蓝配色，适合手机阅读，类似历史年表、王室家谱和首相列表。">
 <meta name="description" content="英国历代全史：从史前到2026年的时期、全部君主与首相、大事、故事、人物关系图、古今地图，中英文对照。A complete bilingual history of Britain.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -451,5 +458,10 @@ header.top h1{letter-spacing:.02em}
 <script src="en-c.js"></script>
 <script src="lib/uk-geo.js"></script>
 <script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude|anthropic/i.test(location.hostname)) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
 </body>
 </html>
