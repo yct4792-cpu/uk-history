@@ -1,0 +1,25 @@
+// 视频：[时期id, YouTube视频ID, 英文标题(核实的), 频道名(核实的), 中文简介(10–30字), 主题关键词(英文小写)]
+// 全部经 YouTube oEmbed 接口核实存在且可嵌入（2026-12-25）。
+window.MEDIA = [
+ ['neo','DkEOsCZfkKo',"Who built Stonehenge?",'English Heritage','英格兰遗产机构讲解：是谁建造了巨石阵','stonehenge'],
+ ['neo','ZRaCQL5ZdDk',"Stonehenge: a Curator's view",'The Ulster Archaeological Society','巨石阵策展人讲座：遗址的年代与用途','stonehenge'],
+ ['roman','-DARGxHhhiI',"Why Was Hadrian's Wall Built?",'TrailBlazed','罗马帝国为何修筑哈德良长城','hadrians wall'],
+ ['heptarchy','jbn9_IKA3ow','Sutton Hoo, an Anglo-Saxon treasure collected across Europe and Asia','Smarthistory','萨顿胡船葬：来自欧亚各地的盎格鲁-撒克逊宝藏','sutton hoo'],
+ ['danelaw','_K6P3T0NIjo','The Danelaw - Alfred vs. Guthrum - Extra History - Part 1','Extra History','动画：阿尔弗雷德大王对抗维京首领古斯鲁姆','danelaw'],
+ ['danelaw','GQMNQgFX9mw','Vikings: War for England - Danelaw DOCUMENTARY','Kings and Generals','纪录片：维京人争夺英格兰与丹麦区的形成','vikings'],
+ ['norman','jB47xpnJzE0','Hastings 1066 - Normans vs. Anglo-Saxons DOCUMENTARY','Kings and Generals','1066年黑斯廷斯战役：诺曼人征服英格兰','hastings'],
+ ['plant','-nemTIilYkk','What was the Magna Carta? (in 90 seconds)','History Vids','90秒了解1215年《大宪章》','magna carta'],
+ ['plant','ySClB6-OH-Q','The past, present, and future of the bubonic plague - Sharon N. DeWitte','TED-Ed','TED-Ed动画：黑死病（腺鼠疫）的过去与未来','black death'],
+ ['lanc','Do7XBxUVJsE','Wars of Roses 1455-1487 - English Civil Wars DOCUMENTARY','Kings and Generals','玫瑰战争全程：兰开斯特与约克的王位之争','wars of the roses'],
+ ['tudor','z1m93bnmUs0',"The Entire History of Henry VIII's 6 Wives",'Majestic Studios','亨利八世六任王后的完整故事','henry viii'],
+ ['cw','6niBsMeNToo','Why Did England Have a Civil War? | History in a Nutshell | Animated History','English Heritage','英格兰遗产动画：英国内战为何爆发','civil war'],
+ ['stuart2','m2O-iIoCcGE','How Did the Great Fire of London Start? | Today in History (1666)','Mr. Louis | Today in History','1666年伦敦大火是怎样烧起来的','great fire'],
+ ['hanover','zhL5DCizj5c','Coal, Steam, and The Industrial Revolution: Crash Course World History #32','CrashCourse','煤、蒸汽与工业革命：为何始于英国','industrial revolution'],
+ ['windsor','yKUp2U-W6Wo','Secrets of the Churchill War Rooms with curator Kate Clements | Youtube edit','British History','丘吉尔战时内阁地下室的秘密（二战）','churchill'],
+ ['windsor','pVEIPrvLO9s',"Rare Colour Footage Of Queen Elizabeth II's Coronation | Our History",'Our History','1953年伊丽莎白二世加冕礼珍贵彩色影像','elizabeth ii'],
+ ['windsor','GbLTwQwXqWc','How Parliament works in nearly 60 seconds','UK Parliament','英国议会官方：一分钟看懂议会如何运作','parliament'],
+ ['windsor','iBRcg05rzHs','Brexit: UK leaves the European Union - BBC News','BBC News','BBC新闻：2020年英国正式脱离欧盟','brexit'],
+ ['bruce','yVuzaI3Ys9M','The Truth About the Battle of Bannockburn (1314) and Robert the Bruce (Documentary)','Celtic History Decoded','1314年班诺克本战役与罗伯特·布鲁斯','bannockburn'],
+ ['wales','oL5cFc0tIJs',"DR ANDY KING: Edward I’s Castles in Wales",'The Mortimer History Society','讲座：爱德华一世征服威尔士所建的城堡','welsh castles'],
+ ['wales','cwXVblc9wkU','Owain Glyndŵr & the Welsh Revolt // Medieval Wales History Documentary','Josh Page','欧文·格林杜尔领导的威尔士大起义','owain glyndwr'],
+];
